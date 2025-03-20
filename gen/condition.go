@@ -32,5 +32,5 @@ func Condition(r *rand.Rand, patientIdx int, date time.Time) Object {
 }
 
 func randIcd10Code(r *rand.Rand) string {
-	return fmt.Sprintf("%s%02d", string(65+r.Intn(26)), r.Intn(100))
+	return fmt.Sprintf("%s%02d.%d", string(65+r.Intn(26)), r.Intn(100), r.Intn(10))
 }
