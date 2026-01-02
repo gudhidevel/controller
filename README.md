@@ -1,7 +1,7 @@
 [![Build Status](https://travis-ci.org/samply/timsrust_pyo3.svg?branch=master)](https://travis-ci.org/samply/timsrust_pyo3)
 [![Go Report Card](https://goreportcard.com/badge/github.com/samply/timsrust_pyo3)](https://goreportcard.com/report/github.com/samply/timsrust_pyo3)
 
-# Nextcloud
+# controller
 
 timsrust_pyo3 is a command line tool to generate FHIR test data following the [BBMRI Implementation Guide][1].
 
